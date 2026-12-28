@@ -133,6 +133,9 @@ footer p+p{margin-top:6px}
 
 @media(max-width:980px){.trips{grid-template-columns:repeat(2,minmax(0,1fr))}.body{grid-template-columns:minmax(0,1fr) 310px;gap:32px;padding:28px}}
 @media(max-width:760px){
+ .found>*{white-space:nowrap}
+ .found label{font-size:0}
+ .found label select{font-size:15px}
  .intro{padding:16px 0 30px}
  .trips{grid-template-columns:minmax(0,1fr);gap:38px;padding-bottom:64px}
  dialog{width:100%;max-width:100%;max-height:94dvh;margin:auto 0 0;border-radius:24px 24px 0 0}
@@ -168,7 +171,7 @@ footer p+p{margin-top:6px}
   </main>
   <footer>
     <p id="checked"></p>
-    <p>Hotel photos: Booking.com. Therme photo: therme.ro. City photos: <a href="https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Cathedral,_Sofia_(by_Pudelek).JPG">Sofia</a> by Pudelek (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Bucharest_-_Romanian_Athenaeum_(19874090330).jpg">Bucharest</a> by Ștefan Jurcă (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg">Warsaw</a> by Maksym Kozlenko and <a href="https://commons.wikimedia.org/wiki/File:Danube_and_Hungarian_Parliament_Building_by_night.jpg">Budapest</a> by Florian Fèvre (both <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+    <p>Hotel photos: Booking.com. Therme photo: therme.ro. City photos: <a href="https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Cathedral,_Sofia_(by_Pudelek).JPG">Sofia</a> by Pudelek (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Bucharest_-_Romanian_Athenaeum_(19874090330).jpg">Bucharest</a> by Ștefan Jurcă (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg">Warsaw</a> by Maksym Kozlenko and <a href="https://commons.wikimedia.org/wiki/File:Danube_and_Hungarian_Parliament_Building_by_night.jpg">Budapest</a> by Florian Fèvre and <a href="https://commons.wikimedia.org/wiki/File:Vista_dello_skyline_di_Tirana.jpg">Tirana</a> by Albnext (all <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Stunning_Larnaca_Castle_and_finikoudes_-_panoramio.jpg">Larnaca</a> by Georgy Papantoniou (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</p>
   </footer>
 </div>
 <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
@@ -396,6 +399,145 @@ const TRIPS = [
         [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square']
       ]
     }
+  },
+  {
+    id: 'tirana-mk', city: 'Tirana', country: 'Albania', hotel: 'mk resort tirana', score: '9.1',
+    dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
+    flights: 282, bag: true, stay: 341,
+    out: { from: 'ATH', to: 'TIA', dep: '07:50', arr: '08:35', mins: 105, by: 'SKY express' },
+    back: { from: 'TIA', to: 'ATH', dep: '20:40', arr: '23:15', mins: 95, by: 'SKY express' },
+    pool: false, sauna: 'free', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Unlimited access to the hotel spa with sauna, included in the rate', 'You leave Thursday morning and come back Sunday night', 'Free shuttle to and from the airport', 'Bathrobes and slippers in the room'],
+    mind: ['You need Friday off', '2 km from the airport, not in the city, so you need a bus or taxi to the centre', 'The big pool is outdoor and seasonal, do not count on it in March'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 18:00 on 25 March. You pay at the hotel. The price needs a free Booking account, it is €379 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/al/mk-tirana.html?checkin=2027-03-25&checkout=2027-03-28&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTI1Ih8KA0FUSBIKMjAyNy0wMy0yNRoDVElBKgJHUTIDNjkwagcIARIDQVRIcgcIARIDVElBGj8SCjIwMjctMDMtMjgiHwoDVElBEgoyMDI3LTAzLTI4GgNBVEgqAkdRMgM2OTFqBwgBEgNUSUFyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      hotel: [
+        [bk('835115730', '45cffe72b6e5fc5ffa7f8ea0cff815a7a55b2fd0f816965b9636160fad34abcd'), 'Terrace in the evening'],
+        [bk('324696154', 'e2f062e25d214c6dc6e2235eb302aa7e720d95aeb2207830f4c188f868775584'), 'Lobby'],
+        [bk('835115733', '8ce0b23695a05784437815e819465afca15c70ee35621a793ed8618a1ed86340'), 'Outdoor pool, in season']
+      ],
+      spa: [
+        [bk('430855363', '4a056b5311afccdd55161d02b4961284adbf3321a427db8b507e7ccf8728a61a'), 'Sauna']
+      ],
+      room: [
+        [bk('835115741', 'db0c820eb5548e0d7c304b7b8e58ad53770de4c5f2ae241154cd7a8e781426cb'), 'Room with a double bed'],
+        [bk('835115745', '9369b2cf20d333319cce32a4cee1f766327ed281c8c3f1f91a948d5804b8aa2a'), 'Room with a bathtub'],
+        [bk('835115682', '797896ea2278e7675de73abfe01690ad1630daf736cf5a226772e194ca2ccdfe'), 'Bathroom']
+      ],
+      food: [
+        [bk('835115719', '9e88865f4d3b6d7670284f1fa29cca9e566248910e69fbfb907f79ac02cfc5bf'), 'Restaurant'],
+        [bk('835115754', '6807c70ca498a524f5a6eb0750aeef8d1ddba4965258bf5de83fd161016ed310'), 'Restaurant corner']
+      ],
+      city: [
+        [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
+      ]
+    }
+  },
+  {
+    id: 'larnaca', city: 'Larnaca', country: 'Cyprus', hotel: 'Sandy Beach Hotel & Spa', score: '8.8',
+    dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
+    flights: 180, bag: false, stay: 530,
+    out: { from: 'ATH', to: 'LCA', dep: '20:35', arr: '22:20', mins: 105, by: 'Wizz Air' },
+    back: { from: 'LCA', to: 'ATH', dep: '19:50', arr: '21:45', mins: 115, by: 'Wizz Air' },
+    pool: true, sauna: 'ask', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Heated indoor pool, sauna and hot tub', 'Right on the beach, and every standard room has a balcony with a side sea view', 'Three full days, the flight back is on Sunday evening'],
+    mind: ['You need Friday off', 'Wizz Air charges extra for a cabin bag, only a small bag is included', 'Ask the hotel if the sauna and hot tub are included, Booking says some spa services cost extra', '10 minutes by car from the centre of Larnaca'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 21 March. You pay nothing until 20 March. The price needs a free Booking account, it is €589 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/cy/sandy-beach.html?checkin=2027-03-25&checkout=2027-03-28&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAzLTI1IiAKA0FUSBIKMjAyNy0wMy0yNRoDTENBKgJXNjIENDYzMGoHCAESA0FUSHIHCAESA0xDQRpAEgoyMDI3LTAzLTI4IiAKA0xDQRIKMjAyNy0wMy0yOBoDQVRIKgJXNjIENDkzM2oHCAESA0xDQXIHCAESA0FUSEABQAFIAXABggELCP___________wGYAQE&curr=EUR&hl=en',
+    photos: {
+      hotel: [
+        [bk('448050682', '4971204cb0765fe4a2f2da5e732c923a700d560f849edcce830ad7564c909d39'), 'Outdoor pools and the sea'],
+        [bk('18630424', '7a910e3015b1a606756ff05e644ca57ef1ebdf60937324244babbea31f5b7929'), 'The beach in the evening']
+      ],
+      spa: [
+        [bk('445758592', '66f3c87a6d6ceafad431c7ef45db42091b055007890cf8d53412cb8333e712b4'), 'Hot tub'],
+        [bk('10878086', '67655b06975fe02d23657cc29517b1c5f33a8fc7f3fa32421e3e2028e9c465b2'), 'Sauna'],
+        [bk('10878980', '6fc2727e058cb026de4ba9fc3af26c853b9026cbbdcabf18792f24beae491134'), 'Relaxation room']
+      ],
+      room: [
+        [bk('442456680', '7931b832545d5e18092da9e7f5c37b6e759e0aeab52e89a2014dcf4c27ac6c18'), 'Bed'],
+        [bk('30876459', '17a2b366ff1ef079ddc9feefa3a838720d483b3926bc27b1a0e264c5d52b5b47'), 'Room'],
+        [bk('441669627', '8831bcd8b550e5c265b79290e7dd03df2192fe1c02fb06110a985cae668c261a'), 'Balcony']
+      ],
+      food: [
+        [bk('30877715', '6933a73602a0768c1e2bfedb887487b6ae17de2b7a5ccfd3cd33acd97c58984a'), 'Breakfast outside'],
+        [bk('30876444', '8139dabd70e7cb090dabe1d0579003a79b2c51acde5474e9f8a3ccf9788ff0ff'), 'Salads and starters']
+      ],
+      city: [
+        [wiki('0/08/Stunning_Larnaca_Castle_and_finikoudes_-_panoramio.jpg'), 'Larnaca Castle and the seafront']
+      ]
+    }
+  },
+  {
+    id: 'tirana-maritim', city: 'Tirana', country: 'Albania', hotel: 'Maritim Hotel Plaza Tirana', score: '9.2',
+    dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
+    flights: 128, bag: false, stay: 636,
+    out: { from: 'ATH', to: 'TIA', dep: '15:50', arr: '16:15', mins: 85, by: 'Wizz Air' },
+    back: { from: 'TIA', to: 'ATH', dep: '06:50', arr: '09:15', mins: 85, by: 'Wizz Air' },
+    pool: false, sauna: 'ask', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['200 m from Skanderbeg Square, in the middle of the city', 'Sauna, steam room and hot tub in the hotel', 'Guests praise the big, fresh breakfast buffet', 'Bathrobes and slippers in the room'],
+    mind: ['You need Friday off', 'The flight back leaves at 06:50, and the clocks go forward that night', 'Wizz Air charges extra for a cabin bag, only a small bag is included', 'No pool, and the hotel does not say if the sauna is included, so ask', 'Booking has no photo of the spa'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 23 March. You pay at the hotel.',
+    hotelUrl: 'https://www.booking.com/hotel/al/the-plaza-tirana.html?checkin=2027-03-25&checkout=2027-03-28&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAzLTI1IiAKA0FUSBIKMjAyNy0wMy0yNRoDVElBKgJXNDIENTIwNGoHCAESA0FUSHIHCAESA1RJQRpAEgoyMDI3LTAzLTI4IiAKA1RJQRIKMjAyNy0wMy0yOBoDQVRIKgJXNDIENTIxMWoHCAESA1RJQXIHCAESA0FUSEABQAFIAXABggELCP___________wGYAQE&curr=EUR&hl=en',
+    photos: {
+      room: [
+        [bk('219770411', 'e00c42c3b08d9cd4fff0a665887f01267f521cbed5e95d33c719d61117f9dadb'), 'Corner room with a city view'],
+        [bk('219910750', '97388aa8c0b2f6ec30f5dc2f60a3db2dc976f4c7c0109c1896656716ba80a6f7'), 'Room with a double bed'],
+        [bk('219770798', '2061459cb31fc5745400e93e6dcd8516ff78e322e1a27ef4e9c367d4525848d9'), 'Bathroom']
+      ],
+      food: [
+        [bk('68829168', '7f4f1a2a6a70b31160c798dbcf0e949bfe9333103810391dd593484de0bd957a'), 'Buffet'],
+        [bk('284981537', '12556fc4c2f0a98da59535e4d0ee830b1bc8a4ce911869ed367eb827ef7956b3'), 'Buffet room'],
+        [bk('284981563', 'e0ef631fb56b5937f01eec33bcc0b3adfd4bb507272330271c4820e406c727d0'), 'Dish at the restaurant']
+      ],
+      hotel: [
+        [bk('285551218', 'fc6202a20df2f3a404e618aaca867db78a30067652eec90d164634c24c93ce5e'), 'The hotel tower'],
+        [bk('284982551', '826574a9c44f24bb2a5992a251054e078decc2f20df25abd22e5097ff24a9df9'), 'Lobby with a piano']
+      ],
+      city: [
+        [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
+      ]
+    }
+  },
+  {
+    id: 'tirana-xheko', city: 'Tirana', country: 'Albania', hotel: 'Xheko Imperial Luxury Hotel & SPA', score: '9.1',
+    dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
+    flights: 128, bag: false, stay: 717,
+    out: { from: 'ATH', to: 'TIA', dep: '15:50', arr: '16:15', mins: 85, by: 'Wizz Air' },
+    back: { from: 'TIA', to: 'ATH', dep: '06:50', arr: '09:15', mins: 85, by: 'Wizz Air' },
+    pool: true, sauna: 'free', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Indoor pool, sauna, steam room and hot tub, unlimited spa access included in the rate', '10 minutes on foot from the main square', 'Guests love the spa and the breakfast', 'Bathrobes and slippers in the room'],
+    mind: ['You need Friday off', 'The flight back leaves at 06:50, and the clocks go forward that night', 'Wizz Air charges extra for a cabin bag, only a small bag is included', 'Booking also shows cheaper partner offers, but they do not mention spa access'],
+    cancel: 'Pick the "Flexible + Breakfast" rate that says "unlimited spa access". Free cancellation until 22 March. You pay at the hotel.',
+    hotelUrl: 'https://www.booking.com/hotel/al/xheko-imperial.html?checkin=2027-03-25&checkout=2027-03-28&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAzLTI1IiAKA0FUSBIKMjAyNy0wMy0yNRoDVElBKgJXNDIENTIwNGoHCAESA0FUSHIHCAESA1RJQRpAEgoyMDI3LTAzLTI4IiAKA1RJQRIKMjAyNy0wMy0yOBoDQVRIKgJXNDIENTIxMWoHCAESA1RJQXIHCAESA0FUSEABQAFIAXABggELCP___________wGYAQE&curr=EUR&hl=en',
+    photos: {
+      spa: [
+        [bk('276107350', 'c03087f84b1653af7eb07bb9ee8342bb1a55f7b189d2619a398c4b3d764c471c'), 'Indoor pool'],
+        [bk('276037019', 'f33bb6507951e990e3e335c41dc819597f4cb65cb3bd26486e42fc981256f3bf'), 'Sauna'],
+        [bk('276037012', '9bff4699a60bf573aef3f60e743ce46e88adc9004afc3d6545b9017276e6440d'), 'Hammam']
+      ],
+      room: [
+        [bk('677795547', '24962b6074cc951825405dae06f9e9fab60e2bf7022ab9e0e7578e8c8c92e220'), 'Room'],
+        [bk('535519889', 'd560e0690dcd1d64865f4d2a31372f31cce8e127dfac7b3e4a55f17184ba8e2c'), 'Room with a garden window'],
+        [bk('677795127', '23fd002360bf9674bdde476d6378028bb58327d4a9a42bbf488b17bddd6fd0f5'), 'Bathroom']
+      ],
+      food: [
+        [bk('277795127', '3da2e332017ae805c9297c211ad77ab097ce463241d38d0b6a82e40afc014589'), 'Breakfast room'],
+        [bk('475364370', '47bf996763cc2bc341a59070228388b28618fc743cfbfb7042c9b5d8234f7785'), 'Restaurant']
+      ],
+      hotel: [
+        [bk('132028128', '8b66671c6e4e03aae8060162adec53983186f4a9ccf2e67ec80fdc599c9df5b4'), 'Lobby under the glass dome'],
+        [bk('132028125', '7add6feff558545db37dc46a411c32b2e16b0b1dedb7f90af0107fe45e2f48e2'), 'The dome']
+      ],
+      city: [
+        [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
+      ]
+    }
   }
 ];
 /* ===== END OF THE WEEKLY PART ===== */
@@ -419,7 +561,8 @@ $('#checked').textContent = `Prices checked on ${CHECKED}. They change often, so
 
 /* Filters. An option is shown only when some trip matches it. */
 const FILTERS = {
-  price: ['Price', [380, 400, 425].map(n => [`Up to €${n}`, t => each(t) <= n])],
+  dates: ['Dates', [...new Set(TRIPS.map(t => t.dates))].map(d => [d, t => t.dates === d])],
+  price: ['Price', [325, 375, 400, 425].map(n => [`Up to €${n}`, t => each(t) <= n])],
   sauna: ['Sauna and pool', [
     ['Pool in the hotel', t => t.pool],
     ['Sauna in the hotel', t => t.sauna !== 'no'],
@@ -554,7 +697,7 @@ view.addEventListener('touchend', e => { if (x0 === null) return; const d = e.ch
 sheet.addEventListener('click', e => {
   if (e.target === sheet || e.target.closest('.close')) return leave();
   const tab = e.target.closest('.tabs button'), ph = e.target.closest('.strip button');
-  if (tab) { strip(tab.dataset.k); sheet.scrollTo({ top: 0, behavior: smooth() }); }
+  if (tab) { strip(tab.dataset.k); sheet.scrollTop = 0; }
   if (ph) { pos = +ph.dataset.i; paint(); view.showModal(); }
 });
 sheet.addEventListener('change', e => { if (e.target.id === 'add-spa') total(); });
