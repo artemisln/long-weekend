@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Long Weekend: five-star trips from Athens</title>
+<meta name="description" content="Three-night trips from Athens in five-star hotels with a pool and sauna. Flights, hotel and breakfast for under €450 each.">
+<meta property="og:title" content="Long Weekend: five-star trips from Athens">
+<meta property="og:description" content="Flights, three nights and breakfast for under €450 each.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://artemisln.github.io/long-weekend/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Alexander_Nevsky_Cathedral%2C_Sofia_%28by_Pudelek%29.JPG/1280px-Alexander_Nevsky_Cathedral%2C_Sofia_%28by_Pudelek%29.JPG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230b6e69'/><path d='M5 19q3.7-4 7.300 0t7.300 0 7.400 0' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#1f2222;--soft:#666d6c;--line:#e4e7e6;--wash:#f4f7f6;--teal:#0b6e69;--r:20px}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Figtree,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:auto;padding:0 max(24px,4vw)}
+
+.brand{display:inline-flex;align-items:center;gap:10px;padding:24px 0;font-weight:700;font-size:18px;color:var(--teal);text-decoration:none}
+.brand svg{width:28px}
+.intro{padding:40px 0 44px;max-width:760px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.04;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+.intro p{margin-top:18px;font-size:18px;color:var(--soft);max-width:54ch}
+
+.trips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;padding-bottom:88px}
+.photos{position:relative}
+.reel{display:flex;aspect-ratio:1/1.04;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r);background:var(--wash)}
+.reel::-webkit-scrollbar{display:none}
+.reel a{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.arrow{position:absolute;top:50%;width:36px;height:36px;margin-top:-18px;border:0;border-radius:50%;background:#fffffff0;box-shadow:0 1px 5px #0003;display:grid;place-items:center;opacity:0;transition:opacity .15s}
+.arrow svg{width:14px}
+.prev{left:12px}.next{right:12px}
+.photos:hover .arrow:not([disabled]),.arrow:focus-visible{opacity:1}
+.dots{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots i{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.55}
+.dots i.on{opacity:1}
+.info{display:block;margin-top:14px;text-decoration:none}
+.row{display:flex;justify-content:space-between;gap:12px}
+.info h2{font-size:18px;font-weight:600}
+.score{white-space:nowrap}
+.info p{color:var(--soft)}
+.info .price{margin-top:8px;color:var(--ink)}
+.price b{font-size:18px;font-weight:600}
+@media(hover:none){.arrow{display:none}}
+
+dialog{border:0;padding:0;margin:auto;width:min(1040px,calc(100vw - 48px));max-height:calc(100dvh - 48px);border-radius:28px;background:#fff;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0f1a1999}
+dialog[open]{animation:up .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.close{position:sticky;top:16px;z-index:2;float:right;margin:16px 16px -60px 0;width:44px;height:44px;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 6px #0003;display:grid;place-items:center}
+.close svg{width:16px}
+.mosaic{display:grid;grid-template:repeat(2,210px)/2fr 1fr 1fr;gap:8px}
+.mosaic img:first-child{grid-row:span 2}
+.body{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:52px;padding:36px 40px 44px}
+.body h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;font-weight:600}
+.lead{margin-top:6px;color:var(--soft)}
+.body h3{margin:30px 0 10px;font-size:18px;font-weight:600}
+.leg{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:12px 0}
+.leg time{font-size:20px;font-weight:600;display:block;line-height:1.2}
+.leg small,.when{font-size:14px;color:var(--soft)}
+.leg .line{height:2px;background:var(--line);position:relative}
+.leg .line span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;padding:0 10px;font-size:14px;color:var(--soft);white-space:nowrap}
+.leg div:last-child{text-align:right}
+.list{list-style:none;display:grid;gap:9px}
+.list li{padding-left:28px;position:relative}
+.list li::before{content:"";position:absolute;left:3px;top:6px;width:12px;height:6px;border:solid var(--teal);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.list .mind::before{width:6px;height:6px;border:0;border-radius:50%;background:#b8bfbd;top:9px;left:6px;transform:none}
+
+.book{align-self:start;position:sticky;top:24px;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:0 8px 28px #0f2a2814}
+.book .total{font-size:17px}
+.book .total b{font-size:30px;letter-spacing:-.02em;font-weight:600}
+dl{margin:16px 0 20px;padding-top:14px;border-top:1px solid var(--line);display:grid;gap:7px;font-size:15px}
+dl div{display:flex;justify-content:space-between;gap:12px}
+dl .sum{font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-weight:600;text-decoration:none;background:var(--teal);color:#fff;transition:background .15s}
+.btn:hover{background:#085550}
+.btn.alt{background:var(--ink)}.btn.alt:hover{background:#000}
+.hint{margin:8px 0 18px;font-size:14px;color:var(--soft)}
+.hint:last-child{margin-bottom:0}
+
+footer{border-top:1px solid var(--line);padding:28px 0 44px;font-size:14px;color:var(--soft)}
+footer p+p{margin-top:6px}
+
+@media(max-width:980px){.trips{grid-template-columns:repeat(2,minmax(0,1fr))}.body{grid-template-columns:minmax(0,1fr) 310px;gap:32px;padding:28px}}
+@media(max-width:760px){
+ .intro{padding:16px 0 30px}
+ .trips{grid-template-columns:minmax(0,1fr);gap:38px;padding-bottom:64px}
+ dialog{width:100%;max-width:100%;max-height:94dvh;margin:auto 0 0;border-radius:24px 24px 0 0}
+ .mosaic{display:flex;height:290px;overflow-x:auto;gap:0;scroll-snap-type:x mandatory;scrollbar-width:none}
+ .mosaic img{flex:0 0 100%;scroll-snap-align:start}
+ .body{display:block;padding:24px 20px calc(28px + env(safe-area-inset-bottom))}
+ .body h2{font-size:28px}
+ .book{position:static;margin-top:30px;padding:20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0b6e69"/><path d="M5 19q3.700-4 7.300 0t7.300 0 7.400 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>Long Weekend</a></header>
+  <main>
+    <section class="intro">
+      <h1>Five-star long weekends from Athens</h1>
+      <p>Direct flights, three nights and breakfast for under €450 each. Every hotel has a pool and a sauna.</p>
+    </section>
+    <section class="trips" id="trips" aria-label="Trips"></section>
+  </main>
+  <footer>
+    <p id="checked"></p>
+    <p>Hotel photos: Booking.com. City photos: <a href="https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Cathedral,_Sofia_(by_Pudelek).JPG">Sofia</a> by Pudelek (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Bucharest_-_Romanian_Athenaeum_(19874090330).jpg">Bucharest</a> by Ștefan Jurcă (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>), <a href="https://commons.wikimedia.org/wiki/File:2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg">Warsaw</a> by Maksym Kozlenko (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+  </footer>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+
+<script>
+{
+/* ===== EDIT HERE EVERY WEEK. Prices are totals for two people, in euros. ===== */
+const CHECKED = '28 December 2026';
+const bk = (id, k) => `https://cf.bstatic.com/xdata/images/hotel/max1024x768/${id}.jpg?k=${k}&o=`;
+const wiki = p => `https://upload.wikimedia.org/wikipedia/commons/thumb/${p}/1280px-${p.split('/').pop()}`;
+const TRIPS = [
+  {
+    id: 'sofia', city: 'Sofia', country: 'Bulgaria', hotel: 'Crowne Plaza Sofia', score: '9.4',
+    dates: '12 to 15 March', days: 'Friday to Monday, Clean Monday weekend',
+    flights: 286, stay: 450,
+    out: { day: 'Fri 12 Mar', from: 'ATH', to: 'SOF', dep: '18:00', arr: '19:45', by: 'SKY express' },
+    back: { day: 'Mon 15 Mar', from: 'SOF', to: 'ATH', dep: '10:05', arr: '11:40', by: 'SKY express' },
+    good: ['19 m indoor pool, hot tub, sauna and steam room', 'Bathrobes and slippers in the room', 'Guests praise the breakfast and the beds'],
+    mind: ['9 km from the centre, with a metro station close by', 'Ask the hotel if the pool and sauna are included, their site does not say'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 4 March. You pay at the hotel.',
+    hotelUrl: 'https://www.booking.com/hotel/bg/crown-plaza-sofia.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDU09GKgJHUTIDNjgwagcIARIDQVRIcgcIARIDU09GGj8SCjIwMjctMDMtMTUiHwoDU09GEgoyMDI3LTAzLTE1GgNBVEgqAkdRMgM2ODFqBwgBEgNTT0ZyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: [
+      [bk('613510741', 'fb7300894361bd3a3bb33c87b78c1a4a1ec5af7d96dd0c89a3b1188f8f6d3b57'), 'Indoor pool at Crowne Plaza Sofia'],
+      [bk('613508034', 'aef81e41ae1b091a4c6f5575617b3df545e1d14269a690a1984f871b583285d3'), 'Hotel room with a king bed'],
+      [wiki('0/04/Alexander_Nevsky_Cathedral%2C_Sofia_%28by_Pudelek%29.JPG'), 'Alexander Nevsky Cathedral in Sofia'],
+      [bk('613507960', 'a5adefcda738e6c34a1cee63506fa337a84a90d2194cc65f6a37dc57e4463fc9'), 'Hotel lobby and staircase'],
+      [bk('613507952', 'ebd6f60f201b2915558b4ba36c4be3add6f15d46dfc9b2a386875e7499e4bcc8'), 'Hotel restaurant']
+    ]
+  },
+  {
+    id: 'bucharest', city: 'Bucharest', country: 'Romania', hotel: 'Grand Hotel Bucharest', score: '8.9',
+    dates: '12 to 15 March', days: 'Friday to Monday, Clean Monday weekend',
+    flights: 290, stay: 542,
+    out: { day: 'Fri 12 Mar', from: 'ATH', to: 'OTP', dep: '19:20', arr: '20:55', by: 'TAROM' },
+    back: { day: 'Mon 15 Mar', from: 'OTP', to: 'ATH', dep: '16:40', arr: '18:20', by: 'TAROM' },
+    good: ['Pool on the 22nd floor, 2 saunas and a hot tub, free for guests', 'In the centre, 200 m from the metro', 'Large breakfast buffet and comfortable beds'],
+    mind: ['The breakfast room gets busy', 'Guests say the hotel shows its age in places'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 8 March. You pay at the hotel. The price needs a free Booking account, it is €601 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/ro/grand-hotel-bucharest.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDT1RQKgJSTzIDMjc0agcIARIDQVRIcgcIARIDT1RQGj8SCjIwMjctMDMtMTUiHwoDT1RQEgoyMDI3LTAzLTE1GgNBVEgqAlJPMgMyNzNqBwgBEgNPVFByBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: [
+      [bk('395530784', '9cdc8d5f5849808de0f77115c56f722453167cfaa17300c3694f3cc8169938e3'), 'Grand Hotel Bucharest at dusk'],
+      [bk('615850972', '4cfdf3223a4f8bce2217810673d20fae23f163a18ba4539c8a38fbefba2bb51f'), 'Hotel room with a king bed'],
+      [wiki('4/4c/Bucharest_-_Romanian_Athenaeum_%2819874090330%29.jpg'), 'Romanian Athenaeum in Bucharest'],
+      [bk('18117671', '61423efc5ffe379d9dac86cb66ac6db25ada55c160ca7fa7547dc848350d3238'), 'View over Bucharest'],
+      [bk('132905875', '5659736ab1f4489ce88e9df0d12b4e2a4653e24574425920c11aaa43d1aa81b4'), 'Food buffet at the hotel']
+    ]
+  },
+  {
+    id: 'warsaw', city: 'Warsaw', country: 'Poland', hotel: 'Radisson Collection Hotel', score: '8.9',
+    dates: '12 to 15 March', days: 'Friday to Monday, Clean Monday weekend',
+    flights: 276, stay: 590,
+    out: { day: 'Fri 12 Mar', from: 'ATH', to: 'WAW', dep: '13:50', arr: '15:30', by: 'LOT' },
+    back: { day: 'Mon 15 Mar', from: 'WAW', to: 'ATH', dep: '15:20', arr: '19:05', by: 'LOT' },
+    good: ['Indoor pool, jacuzzi and sauna zone', 'Bathrobes, slippers and heated bathroom floors', 'In the centre, 500 m from the metro'],
+    mind: ['You need Friday off', 'Guests say the pool is small, busy and a bit cold', 'Ask the hotel if the pool and sauna are included'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 11 March. You pay at the hotel. The price needs a free Booking account, it is €656 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/pl/radissonsascentrumwarszawa.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDV0FXKgJMTzIDNjAyagcIARIDQVRIcgcIARIDV0FXGj8SCjIwMjctMDMtMTUiHwoDV0FXEgoyMDI3LTAzLTE1GgNBVEgqAkxPMgM2MDNqBwgBEgNXQVdyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: [
+      [bk('370079184', 'c0c5a0b979113f1a2f943c68ff456100559a40e891d6d450419746e13286b7d3'), 'Indoor pool and jacuzzi at the Radisson Collection'],
+      [bk('357389025', 'f281b8c43403fe7a95adcd891f5212e80fa67cc2c9d35778c04a07c8c64f3df1'), 'Hotel room with a king bed'],
+      [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square in Warsaw'],
+      [bk('370079171', 'b9cfed109c9986e9af5f1022c85e776db84b24cc2c16ffab6c67521374a595b7'), 'Pool seen from the other side'],
+      [bk('448061593', '7fc7f6bcdf7a139afe7e34b6174b88144845e0b42336971d854fa0abd84f762e'), 'Hotel lobby']
+    ]
+  }
+];
+/* ===== END OF THE WEEKLY PART ===== */
+
+const $ = (s, el = document) => el.querySelector(s);
+const each = t => Math.round((t.flights + t.stay) / 2);
+const img = ([src, alt], lazy) => `<img src="${src}" alt="${alt}" referrerpolicy="no-referrer"${lazy ? ' loading="lazy"' : ''}>`;
+const chev = d => `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+
+$('#checked').textContent = `Prices checked on ${CHECKED}. They change often, so look at the final price before you pay.`;
+
+$('#trips').innerHTML = TRIPS.map(t => `
+  <article>
+    <div class="photos">
+      <div class="reel">${t.photos.map((p, i) => `<a href="#${t.id}" tabindex="-1">${img(p, i)}</a>`).join('')}</div>
+      <button class="arrow prev" aria-label="Previous photo of ${t.city}" disabled>${chev('M10 3 5 8l5 5')}</button>
+      <button class="arrow next" aria-label="Next photo of ${t.city}">${chev('m6 3 5 5-5 5')}</button>
+      <div class="dots" aria-hidden="true">${t.photos.map((_, i) => `<i${i ? '' : ' class="on"'}></i>`).join('')}</div>
+    </div>
+    <a class="info" href="#${t.id}">
+      <div class="row"><h2>${t.city}, ${t.country}</h2><span class="score" aria-label="${t.score} out of 10 on Booking">★ ${t.score}</span></div>
+      <p>${t.hotel}</p><p>${t.dates}</p>
+      <p class="price"><b>€${each(t)}</b> per person</p>
+    </a>
+  </article>`).join('');
+
+for (const box of document.querySelectorAll('.photos')) {
+  const reel = $('.reel', box), dots = [...box.querySelectorAll('i')], prev = $('.prev', box), next = $('.next', box);
+  const at = () => Math.round(reel.scrollLeft / reel.clientWidth);
+  const go = d => reel.scrollTo({ left: (at() + d) * reel.clientWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  prev.onclick = () => go(-1); next.onclick = () => go(1);
+  reel.addEventListener('scroll', () => {
+    const n = at();
+    dots.forEach((d, i) => d.classList.toggle('on', i === n));
+    prev.disabled = n === 0; next.disabled = n === dots.length - 1;
+  }, { passive: true });
+}
+
+const leg = l => `<p class="when">${l.day}, ${l.by}</p><div class="leg"><div><time>${l.dep}</time><small>${l.from}</small></div><div class="line"><span>direct</span></div><div><time>${l.arr}</time><small>${l.to}</small></div></div>`;
+const sheet = $('#sheet');
+const show = () => {
+  const t = TRIPS.find(x => '#' + x.id === location.hash);
+  if (!t) { if (sheet.open) sheet.close(); return; }
+  sheet.innerHTML = `
+    <button class="close" aria-label="Close">${chev('m3 3 10 10M13 3 3 13')}</button>
+    <div class="mosaic">${t.photos.map(p => img(p)).join('')}</div>
+    <div class="body">
+      <div>
+        <h2 id="sheet-title">${t.city}, ${t.dates}</h2>
+        <p class="lead">${t.hotel}, ${t.score} on Booking. ${t.days}.</p>
+        <h3>Flights</h3>${leg(t.out)}${leg(t.back)}
+        <h3>Why this one</h3><ul class="list">${t.good.map(x => `<li>${x}</li>`).join('')}</ul>
+        <h3>Good to know</h3><ul class="list">${t.mind.map(x => `<li class="mind">${x}</li>`).join('')}</ul>
+      </div>
+      <aside class="book">
+        <p class="total"><b>€${each(t)}</b> per person</p>
+        <dl><div><dt>Flights for two, with cabin bags</dt><dd>€${t.flights}</dd></div><div><dt>3 nights with breakfast</dt><dd>€${t.stay}</dd></div><div class="sum"><dt>Total for two</dt><dd>€${t.flights + t.stay}</dd></div></dl>
+        <a class="btn" href="${t.hotelUrl}" target="_blank" rel="noopener">1. Reserve the hotel</a>
+        <p class="hint">${t.cancel}</p>
+        <a class="btn alt" href="${t.flightUrl}" target="_blank" rel="noopener">2. Book the flights</a>
+        <p class="hint">Opens with both flights already picked. Choose ${t.out.by} as the seller for this price.</p>
+      </aside>
+    </div>`;
+  if (!sheet.open) sheet.showModal();
+  sheet.scrollTop = 0;
+};
+const leave = () => { history.replaceState(null, '', location.pathname + location.search); if (sheet.open) sheet.close(); };
+sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('.close')) leave(); });
+sheet.addEventListener('cancel', e => { e.preventDefault(); leave(); });
+addEventListener('hashchange', show);
+show();
+}
+</script>
+</body>
+</html>
