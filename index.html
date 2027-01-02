@@ -180,7 +180,7 @@ footer p+p{margin-top:6px}
 <script>
 {
 /* ===== EDIT HERE EVERY WEEK. Prices are totals for two people, in euros. ===== */
-const CHECKED = '28 December 2026';
+const CHECKED = '2 January 2027';
 const bk = (id, k) => `https://cf.bstatic.com/xdata/images/hotel/max1024x768/${id}.jpg?k=${k}&o=`;
 const wiki = p => `https://upload.wikimedia.org/wikipedia/commons/thumb/${p}/1280px-${p.split('/').pop()}`;
 const SPAS = {
@@ -191,212 +191,37 @@ const SPAS = {
 };
 const TRIPS = [
   {
-    id: 'sofia', city: 'Sofia', country: 'Bulgaria', hotel: 'Crowne Plaza Sofia', score: '9.4',
+    id: 'tirana-mk-12', city: 'Tirana', country: 'Albania', hotel: 'mk resort tirana', score: '9.1',
     dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 286, bag: true, stay: 450,
-    out: { from: 'ATH', to: 'SOF', dep: '18:00', arr: '19:45', mins: 105, by: 'SKY express' },
-    back: { from: 'SOF', to: 'ATH', dep: '10:05', arr: '11:40', mins: 95, by: 'SKY express' },
-    pool: true, sauna: 'ask', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['19 m indoor pool, hot tub, sauna and steam room', 'Bathrobes and slippers in the room', 'Guests praise the breakfast and the beds'],
-    mind: ['9 km from the centre, with a metro station close by', 'Ask the hotel if the pool and sauna are included, their site does not say'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 4 March. You pay at the hotel.',
-    hotelUrl: 'https://www.booking.com/hotel/bg/crown-plaza-sofia.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDU09GKgJHUTIDNjgwagcIARIDQVRIcgcIARIDU09GGj8SCjIwMjctMDMtMTUiHwoDU09GEgoyMDI3LTAzLTE1GgNBVEgqAkdRMgM2ODFqBwgBEgNTT0ZyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    flights: 240, bag: true, stay: 341,
+    out: { from: 'ATH', to: 'TIA', dep: '18:00', arr: '18:45', mins: 105, by: 'SKY express' },
+    back: { from: 'TIA', to: 'ATH', dep: '09:10', arr: '11:45', mins: 95, by: 'SKY express' },
+    pool: false, sauna: 'free', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Unlimited access to the hotel spa with sauna, included in the rate', 'Free shuttle to and from the airport', 'Bathrobes and slippers in the room'],
+    mind: ['2 km from the airport, not in the city, so you need a bus or taxi to the centre', 'The big pool is outdoor and seasonal, do not count on it in March', 'The flight back on Monday leaves at 09:10'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 18:00 on 12 March. You pay at the hotel. The price needs a free Booking account, it is €379 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/al/mk-tirana.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDVElBKgJHUTIDNjkwagcIARIDQVRIcgcIARIDVElBGj8SCjIwMjctMDMtMTUiHwoDVElBEgoyMDI3LTAzLTE1GgNBVEgqAkdRMgM2OTFqBwgBEgNUSUFyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
     photos: {
       spa: [
-        [bk('613510741', 'fb7300894361bd3a3bb33c87b78c1a4a1ec5af7d96dd0c89a3b1188f8f6d3b57'), 'Indoor pool'],
-        [bk('613510745', '67994934e0eb82269ef78fb242efdfc5a4cfbfb5fa60a0f7923c87cdf1e52933'), 'Sauna'],
-        [bk('613510751', '4202093a40a5cebf689bb030ad1bf9e1ebd297cbfe301e6c6d3694ab3a0118ef'), 'Hot tub']
-      ],
-      room: [
-        [bk('613508034', 'aef81e41ae1b091a4c6f5575617b3df545e1d14269a690a1984f871b583285d3'), 'Room with a king bed'],
-        [bk('613508082', '5343aabbd1a0481495fe37acb37f2518678047f6161cb8a502c92700f721e69f'), 'Armchair by the window'],
-        [bk('613508037', 'ad0e781b59e53a2bea7c1e6ffe2b209918ddfd443b61c6ef7536ec855e490765'), 'Bathroom with a walk-in shower']
-      ],
-      food: [
-        [bk('613507956', 'c51a9996d373c1ee778326daa344454126d7e7a1b1cf65d24f6e0e451ce0c54e'), 'Breakfast buffet'],
-        [bk('613507948', '6d4ad0772b3b5edbdd8fdb4de29a131aff5d31cc1ea0876b08a7bc1ae675bee2'), 'Fruit and yogurt at the buffet'],
-        [bk('613507952', 'ebd6f60f201b2915558b4ba36c4be3add6f15d46dfc9b2a386875e7499e4bcc8'), 'Restaurant']
+        [bk('430855363', '4a056b5311afccdd55161d02b4961284adbf3321a427db8b507e7ccf8728a61a'), 'Sauna']
       ],
       hotel: [
-        [bk('613507960', 'a5adefcda738e6c34a1cee63506fa337a84a90d2194cc65f6a37dc57e4463fc9'), 'Lobby and staircase'],
-        [bk('613507919', '82b8450c2f1d2c488940e2095c9d2c83882e601a7843213abab0c1dc327b8244'), 'Bar']
-      ],
-      city: [
-        [wiki('0/04/Alexander_Nevsky_Cathedral%2C_Sofia_%28by_Pudelek%29.JPG'), 'Alexander Nevsky Cathedral']
-      ]
-    }
-  },
-  {
-    id: 'warsaw-westin', city: 'Warsaw', country: 'Poland', hotel: 'The Westin Warsaw', score: '8.9',
-    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 276, bag: true, stay: 494,
-    out: { from: 'ATH', to: 'WAW', dep: '13:50', arr: '15:30', mins: 160, by: 'LOT' },
-    back: { from: 'WAW', to: 'ATH', dep: '15:20', arr: '19:05', mins: 165, by: 'LOT' },
-    pool: false, sauna: 'ask', spa: 'sante', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['Sauna and steam room in the hotel, 24-hour gym', 'Breakfast scores 9.2 on Booking', '300 m from the metro, near the central station'],
-    mind: ['You need Friday off', 'No pool in the hotel', 'One guest says the sauna is included, ask the hotel to be sure'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Take the one that says "pay at the property". Free cancellation until 11 March.',
-    hotelUrl: 'https://www.booking.com/hotel/pl/thewestinwarsaw.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDV0FXKgJMTzIDNjAyagcIARIDQVRIcgcIARIDV0FXGj8SCjIwMjctMDMtMTUiHwoDV0FXEgoyMDI3LTAzLTE1GgNBVEgqAkxPMgM2MDNqBwgBEgNXQVdyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
-    photos: {
-      room: [
-        [bk('494040466', '6d6b52562011c1c405ce07c637c051233bc7b822758a0eb8d799b01007aee0d0'), 'Room with a city view'],
-        [bk('512248409', 'b82af11fb27f866a4544c66abd6f6f60bdf6279ec2efefd28b922a7475e06ec1'), 'Room with a king bed'],
-        [bk('531468163', '7d84c93474e281c167243cb23e6781ad2f58cb592e8fb84d4eac37205dbe9d0c'), 'Bathroom']
-      ],
-      food: [
-        [bk('596023894', '85b1ba17562bcd17a6c2490932da5272ed85b26e9c2c3a5019938a2540b24feb'), 'Dishes at the restaurant'],
-        [bk('629867498', '378f05468a8f4a2bf0d1866d31dddecca0e0fb6440ebe29da056d6775ae5539a'), 'Sushi counter']
-      ],
-      hotel: [
-        [bk('604525692', 'cbc1a146d09a2a634bb70222ea87603026a0c18cd3461ae4c2d6370e6b4eb063'), 'The Westin tower'],
-        [bk('895658148', '2390707e1f460da81a676c56d2a4a91b85868a47ff67ea9254c0f4cac4b9b8d4'), 'Lobby']
-      ],
-      city: [
-        [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square']
-      ]
-    }
-  },
-  {
-    id: 'budapest', city: 'Budapest', country: 'Hungary', hotel: 'Mystery Hotel Budapest', score: '9.2',
-    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 208, bag: false, stay: 571,
-    out: { from: 'ATH', to: 'BUD', dep: '20:00', arr: '21:05', mins: 125, by: 'Ryanair' },
-    back: { from: 'BUD', to: 'ATH', dep: '06:35', arr: '09:35', mins: 120, by: 'Ryanair' },
-    pool: false, sauna: 'free', spa: 'szechenyi', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['Unlimited access to the hotel spa: sauna, steam room and jacuzzi', 'A palace building with an indoor garden', 'Near the metro, 1.6 km from the centre'],
-    mind: ['The flight back leaves at 06:35', 'Ryanair charges extra for a cabin bag, only a small bag is included', 'The spa is small and there is no swimming pool', 'Some guests find the breakfast choice limited'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 10 March. You pay at the hotel. The price needs a free Booking account.',
-    hotelUrl: 'https://www.booking.com/hotel/hu/mystery-budapest.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAzLTEyIiAKA0FUSBIKMjAyNy0wMy0xMhoDQlVEKgJGUjIENzU5NmoHCAESA0FUSHIHCAESA0JVRBpAEgoyMDI3LTAzLTE1IiAKA0JVRBIKMjAyNy0wMy0xNRoDQVRIKgJGUjIENzU5NWoHCAESA0JVRHIHCAESA0FUSEABQAFIAXABggELCP___________wGYAQE&curr=EUR&hl=en',
-    photos: {
-      spa: [
-        [bk('192120844', '2819aba0f30947c055051fde1d0e2021f92360b9f6436921be899890585dc431'), 'Jacuzzi under the glass roof'],
-        [bk('363427385', 'f6769bcfcff2852a7b1da37e1c433ceeef1120102093d8037c27b1af6e91e021'), 'Indoor garden']
+        [bk('835115730', '45cffe72b6e5fc5ffa7f8ea0cff815a7a55b2fd0f816965b9636160fad34abcd'), 'Terrace in the evening'],
+        [bk('324696154', 'e2f062e25d214c6dc6e2235eb302aa7e720d95aeb2207830f4c188f868775584'), 'Lobby'],
+        [bk('835115733', '8ce0b23695a05784437815e819465afca15c70ee35621a793ed8618a1ed86340'), 'Outdoor pool, in season']
       ],
       room: [
-        [bk('192120886', '55e9544b1f6f15ddc21bb816b8975f7b439ed14d367dac8ccfe3683258416751'), 'Room with the Mona Lisa'],
-        [bk('550689354', '4abfb9e44bf0e0c70c3759f02716dc33d64efc3d7c692f8e3453b569aa8007d0'), 'Room with a king bed'],
-        [bk('550688800', 'ee41b3eb5ee50c96375d7b4d7ba0615f504cab344e6c64ff40511570fadf2f70'), 'Bathroom']
+        [bk('835115741', 'db0c820eb5548e0d7c304b7b8e58ad53770de4c5f2ae241154cd7a8e781426cb'), 'Room with a double bed'],
+        [bk('835115745', '9369b2cf20d333319cce32a4cee1f766327ed281c8c3f1f91a948d5804b8aa2a'), 'Room with a bathtub'],
+        [bk('835115682', '797896ea2278e7675de73abfe01690ad1630daf736cf5a226772e194ca2ccdfe'), 'Bathroom']
       ],
       food: [
-        [bk('770192883', '64714485c51470216e7931711bf986f6957d0909a81401275c025845fae5d307'), 'Breakfast buffet'],
-        [bk('766433095', '81b0ccb5b46c93f71612a932833c8a3fab11c7d367289a96239e711682a25cfe'), 'Breakfast plates']
-      ],
-      hotel: [
-        [bk('233947624', '09f37e2dfc7aae8ed0ca88c22e3bcfa300865fab950744e97e7ab4de26ec332c'), 'Restaurant hall'],
-        [bk('233947550', 'd727f298e7eca6c9e1f94f571984b6ba50013ea29519e4c9ef6468526a2a84e7'), 'Courtyard']
+        [bk('835115719', '9e88865f4d3b6d7670284f1fa29cca9e566248910e69fbfb907f79ac02cfc5bf'), 'Restaurant'],
+        [bk('835115754', '6807c70ca498a524f5a6eb0750aeef8d1ddba4965258bf5de83fd161016ed310'), 'Restaurant corner']
       ],
       city: [
-        [wiki('5/5c/Danube_and_Hungarian_Parliament_Building_by_night.jpg'), 'The Danube and the Parliament at night']
-      ]
-    }
-  },
-  {
-    id: 'bucharest', city: 'Bucharest', country: 'Romania', hotel: 'Grand Hotel Bucharest', score: '8.9',
-    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 290, bag: true, stay: 542,
-    out: { from: 'ATH', to: 'OTP', dep: '19:20', arr: '20:55', mins: 95, by: 'TAROM' },
-    back: { from: 'OTP', to: 'ATH', dep: '16:40', arr: '18:20', mins: 100, by: 'TAROM' },
-    pool: true, sauna: 'free', spa: 'therme', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['Pool on the 22nd floor, 2 saunas and a hot tub, free for guests', 'In the centre, 200 m from the metro', 'Large breakfast buffet and comfortable beds'],
-    mind: ['The breakfast room gets busy', 'Guests say the hotel shows its age in places', 'Booking has no photo of the pool'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 8 March. You pay at the hotel. The price needs a free Booking account, it is €601 without one.',
-    hotelUrl: 'https://www.booking.com/hotel/ro/grand-hotel-bucharest.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDT1RQKgJSTzIDMjc0agcIARIDQVRIcgcIARIDT1RQGj8SCjIwMjctMDMtMTUiHwoDT1RQEgoyMDI3LTAzLTE1GgNBVEgqAlJPMgMyNzNqBwgBEgNPVFByBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
-    photos: {
-      hotel: [
-        [bk('395530784', '9cdc8d5f5849808de0f77115c56f722453167cfaa17300c3694f3cc8169938e3'), 'The hotel at dusk'],
-        [bk('18117671', '61423efc5ffe379d9dac86cb66ac6db25ada55c160ca7fa7547dc848350d3238'), 'View from the top']
-      ],
-      spa: [
-        [bk('604750401', '445b4de6a4d99ccae994dc53ff948514b063370da56522a2738802b790563f85'), 'Sauna'],
-        [bk('605159750', '115f340bc4036ff8b9bb58bad8cb7a07dbcf320fee5c9ff56becea51620e2c3f'), 'Sun loungers']
-      ],
-      room: [
-        [bk('615850972', '4cfdf3223a4f8bce2217810673d20fae23f163a18ba4539c8a38fbefba2bb51f'), 'Room with a king bed'],
-        [bk('615850961', 'c82a5467c4a1df596cb682ea58a58337ecf3c2f109569c8d5dfc93e8c78822fb'), 'Room'],
-        [bk('604752875', 'df7f82cb41eedb83064ff961590737bcc1bb7af05801e6e552e38b40d674c94e'), 'Bathroom']
-      ],
-      food: [
-        [bk('132905875', '5659736ab1f4489ce88e9df0d12b4e2a4653e24574425920c11aaa43d1aa81b4'), 'Buffet'],
-        [bk('132904442', '0e9db4a41b66a1ee034e4949169f9c71d7872ccbfd7ea8c9941ec4e118a0c154'), 'Breakfast dishes'],
-        [bk('605158286', '085bb3d382ac03a43f653b9e7d9945471aa5265a9c64fa410c21706281fca6d7'), 'Restaurant with a view']
-      ],
-      city: [
-        [wiki('4/4c/Bucharest_-_Romanian_Athenaeum_%2819874090330%29.jpg'), 'Romanian Athenaeum']
-      ]
-    }
-  },
-  {
-    id: 'bucharest-continental', city: 'Bucharest', country: 'Romania', hotel: 'Grand Hotel Continental', score: '9.1',
-    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 290, bag: true, stay: 553,
-    out: { from: 'ATH', to: 'OTP', dep: '19:20', arr: '20:55', mins: 95, by: 'TAROM' },
-    back: { from: 'OTP', to: 'ATH', dep: '16:40', arr: '18:20', mins: 100, by: 'TAROM' },
-    pool: false, sauna: 'free', spa: 'therme', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['Dry sauna and whirlpool, free for guests', 'Historic building in the centre', 'Guests praise the big breakfast buffet', 'Bathrobes and slippers in the room'],
-    mind: ['No swimming pool in the hotel', 'Old-style rooms, not modern'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 4 March. You pay nothing until 3 March. The price needs a free Booking account, it is €613 without one.',
-    hotelUrl: 'https://www.booking.com/hotel/ro/grand-continental.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDT1RQKgJSTzIDMjc0agcIARIDQVRIcgcIARIDT1RQGj8SCjIwMjctMDMtMTUiHwoDT1RQEgoyMDI3LTAzLTE1GgNBVEgqAlJPMgMyNzNqBwgBEgNPVFByBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
-    photos: {
-      hotel: [
-        [bk('135994622', '5c402f8232dabca37f2be86658b2128853b60602be87bed10a6ebd6a2bda4df4'), 'The hotel on Victory Avenue'],
-        [bk('187449146', '3b0e9fcf2b5efddc08b2eff72a68f10256c94d52d1895a1e1c9e0bd21f63512a'), 'Lobby'],
-        [bk('193450976', '69f72426ff70c0a1ac7c82c1246fbfc8433d3185cd4977cccd4d9213ebc23dbf'), 'Dining room']
-      ],
-      spa: [
-        [bk('575330564', '75a8527f5125af5c7a4ffc293b1e1a3f5fa62a03d7d5667267e6f798960eebf6'), 'Whirlpool']
-      ],
-      room: [
-        [bk('187453246', 'c103c52dd6ae513b73a6e3c2480137c6c67a91c60b77a8b008f71d1ab4a3db19'), 'Room'],
-        [bk('187453350', '8a761fa117e55e61e63492353baa0f4f7a3a15d9e6a05c11948ed21cef391035'), 'Room with a king bed'],
-        [bk('187465401', '4a3058dd28638548eb281de96d0d72aa1f019086accc25ac6c91409c2511a86f'), 'Bathroom']
-      ],
-      food: [
-        [bk('655028142', 'e9199de629aceaaef86ca1f6113e69eb6cce6c52c3c04075e367c6b3b9488faa'), 'Breakfast buffet'],
-        [bk('655028734', '96052f64132f57b5fbea67ea30589e907061a42fc8c783e3e4552122788ee623'), 'Buffet, other side'],
-        [bk('135995112', '46435dc6a5689daa8c2e75820a181653ee2ba1d4b962e956eb53deaad6900bc6'), 'Cold cuts at breakfast']
-      ],
-      city: [
-        [wiki('4/4c/Bucharest_-_Romanian_Athenaeum_%2819874090330%29.jpg'), 'Romanian Athenaeum']
-      ]
-    }
-  },
-  {
-    id: 'warsaw', city: 'Warsaw', country: 'Poland', hotel: 'Radisson Collection Hotel', score: '8.9',
-    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
-    flights: 276, bag: true, stay: 590,
-    out: { from: 'ATH', to: 'WAW', dep: '13:50', arr: '15:30', mins: 160, by: 'LOT' },
-    back: { from: 'WAW', to: 'ATH', dep: '15:20', arr: '19:05', mins: 165, by: 'LOT' },
-    pool: true, sauna: 'ask', spa: 'sante', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
-    good: ['Indoor pool, jacuzzi and sauna zone', 'Bathrobes, slippers and heated bathroom floors', 'In the centre, 500 m from the metro'],
-    mind: ['You need Friday off', 'Guests say the pool is small, busy and a bit cold', 'Ask the hotel if the pool and sauna are included'],
-    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 11 March. You pay at the hotel. The price needs a free Booking account, it is €656 without one.',
-    hotelUrl: 'https://www.booking.com/hotel/pl/radissonsascentrumwarszawa.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
-    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDV0FXKgJMTzIDNjAyagcIARIDQVRIcgcIARIDV0FXGj8SCjIwMjctMDMtMTUiHwoDV0FXEgoyMDI3LTAzLTE1GgNBVEgqAkxPMgM2MDNqBwgBEgNXQVdyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
-    photos: {
-      spa: [
-        [bk('370079184', 'c0c5a0b979113f1a2f943c68ff456100559a40e891d6d450419746e13286b7d3'), 'Pool and jacuzzi'],
-        [bk('370079178', 'f90884d27f92c30da2609c231d2b5f7bb9fbfab68a2538c390418c6f8563a3ab'), 'Pool'],
-        [bk('357389217', 'c2dedc16e169b8a88266d36fd5c83396b7e9387df19462455ab3f849ad2671bf'), 'Sauna and showers']
-      ],
-      room: [
-        [bk('357389025', 'f281b8c43403fe7a95adcd891f5212e80fa67cc2c9d35778c04a07c8c64f3df1'), 'Room with a king bed'],
-        [bk('448061609', 'c82cd0d47ff0eb1a72c40b113d6785760d2ce1ab5ee0c60a7a3c18b2a4465d99'), 'Bathrobe in the room'],
-        [bk('357389059', '88cfcf8f319ff8e4d703ca9a9ca555b26c2c817186b0881183393ce6795e1439'), 'Bedroom']
-      ],
-      food: [
-        [bk('371202602', '84cce98cfceeab55af9535527dc1cba1198c5c6ac17c9128ee82f609bedb3e61'), 'Egg on toast'],
-        [bk('448061608', 'da90e3cafb52620ce7b708ea7402224c748b6cb75e584b8b3358a7237aa2c193'), 'Pastries and fruit']
-      ],
-      hotel: [
-        [bk('448061593', '7fc7f6bcdf7a139afe7e34b6174b88144845e0b42336971d854fa0abd84f762e'), 'Lobby']
-      ],
-      city: [
-        [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square']
+        [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
       ]
     }
   },
@@ -438,7 +263,7 @@ const TRIPS = [
   {
     id: 'larnaca', city: 'Larnaca', country: 'Cyprus', hotel: 'Sandy Beach Hotel & Spa', score: '8.8',
     dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
-    flights: 180, bag: false, stay: 530,
+    flights: 160, bag: false, stay: 530,
     out: { from: 'ATH', to: 'LCA', dep: '20:35', arr: '22:20', mins: 105, by: 'Wizz Air' },
     back: { from: 'LCA', to: 'ATH', dep: '19:50', arr: '21:45', mins: 115, by: 'Wizz Air' },
     pool: true, sauna: 'ask', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
@@ -504,6 +329,145 @@ const TRIPS = [
     }
   },
   {
+    id: 'warsaw-westin', city: 'Warsaw', country: 'Poland', hotel: 'The Westin Warsaw', score: '8.9',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 276, bag: true, stay: 493,
+    out: { from: 'ATH', to: 'WAW', dep: '13:50', arr: '15:30', mins: 160, by: 'LOT' },
+    back: { from: 'WAW', to: 'ATH', dep: '15:20', arr: '19:05', mins: 165, by: 'LOT' },
+    pool: false, sauna: 'ask', spa: 'sante', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Sauna and steam room in the hotel, 24-hour gym', 'Breakfast scores 9.2 on Booking', '300 m from the metro, near the central station'],
+    mind: ['You need Friday off', 'No pool in the hotel', 'One guest says the sauna is included, ask the hotel to be sure'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Take the one that says "pay at the property". Free cancellation until 11 March.',
+    hotelUrl: 'https://www.booking.com/hotel/pl/thewestinwarsaw.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDV0FXKgJMTzIDNjAyagcIARIDQVRIcgcIARIDV0FXGj8SCjIwMjctMDMtMTUiHwoDV0FXEgoyMDI3LTAzLTE1GgNBVEgqAkxPMgM2MDNqBwgBEgNXQVdyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      room: [
+        [bk('494040466', '6d6b52562011c1c405ce07c637c051233bc7b822758a0eb8d799b01007aee0d0'), 'Room with a city view'],
+        [bk('512248409', 'b82af11fb27f866a4544c66abd6f6f60bdf6279ec2efefd28b922a7475e06ec1'), 'Room with a king bed'],
+        [bk('531468163', '7d84c93474e281c167243cb23e6781ad2f58cb592e8fb84d4eac37205dbe9d0c'), 'Bathroom']
+      ],
+      food: [
+        [bk('596023894', '85b1ba17562bcd17a6c2490932da5272ed85b26e9c2c3a5019938a2540b24feb'), 'Dishes at the restaurant'],
+        [bk('629867498', '378f05468a8f4a2bf0d1866d31dddecca0e0fb6440ebe29da056d6775ae5539a'), 'Sushi counter']
+      ],
+      hotel: [
+        [bk('604525692', 'cbc1a146d09a2a634bb70222ea87603026a0c18cd3461ae4c2d6370e6b4eb063'), 'The Westin tower'],
+        [bk('895658148', '2390707e1f460da81a676c56d2a4a91b85868a47ff67ea9254c0f4cac4b9b8d4'), 'Lobby']
+      ],
+      city: [
+        [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square']
+      ]
+    }
+  },
+  {
+    id: 'sofia', city: 'Sofia', country: 'Bulgaria', hotel: 'Crowne Plaza Sofia', score: '9.4',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 320, bag: true, stay: 450,
+    out: { from: 'ATH', to: 'SOF', dep: '18:00', arr: '19:45', mins: 105, by: 'SKY express' },
+    back: { from: 'SOF', to: 'ATH', dep: '10:05', arr: '11:40', mins: 95, by: 'SKY express' },
+    pool: true, sauna: 'ask', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['19 m indoor pool, hot tub, sauna and steam room', 'Bathrobes and slippers in the room', 'Guests praise the breakfast and the beds'],
+    mind: ['9 km from the centre, with a metro station close by', 'Ask the hotel if the pool and sauna are included, their site does not say'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 4 March. You pay at the hotel.',
+    hotelUrl: 'https://www.booking.com/hotel/bg/crown-plaza-sofia.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDU09GKgJHUTIDNjgwagcIARIDQVRIcgcIARIDU09GGj8SCjIwMjctMDMtMTUiHwoDU09GEgoyMDI3LTAzLTE1GgNBVEgqAkdRMgM2ODFqBwgBEgNTT0ZyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      spa: [
+        [bk('613510741', 'fb7300894361bd3a3bb33c87b78c1a4a1ec5af7d96dd0c89a3b1188f8f6d3b57'), 'Indoor pool'],
+        [bk('613510745', '67994934e0eb82269ef78fb242efdfc5a4cfbfb5fa60a0f7923c87cdf1e52933'), 'Sauna'],
+        [bk('613510751', '4202093a40a5cebf689bb030ad1bf9e1ebd297cbfe301e6c6d3694ab3a0118ef'), 'Hot tub']
+      ],
+      room: [
+        [bk('613508034', 'aef81e41ae1b091a4c6f5575617b3df545e1d14269a690a1984f871b583285d3'), 'Room with a king bed'],
+        [bk('613508082', '5343aabbd1a0481495fe37acb37f2518678047f6161cb8a502c92700f721e69f'), 'Armchair by the window'],
+        [bk('613508037', 'ad0e781b59e53a2bea7c1e6ffe2b209918ddfd443b61c6ef7536ec855e490765'), 'Bathroom with a walk-in shower']
+      ],
+      food: [
+        [bk('613507956', 'c51a9996d373c1ee778326daa344454126d7e7a1b1cf65d24f6e0e451ce0c54e'), 'Breakfast buffet'],
+        [bk('613507948', '6d4ad0772b3b5edbdd8fdb4de29a131aff5d31cc1ea0876b08a7bc1ae675bee2'), 'Fruit and yogurt at the buffet'],
+        [bk('613507952', 'ebd6f60f201b2915558b4ba36c4be3add6f15d46dfc9b2a386875e7499e4bcc8'), 'Restaurant']
+      ],
+      hotel: [
+        [bk('613507960', 'a5adefcda738e6c34a1cee63506fa337a84a90d2194cc65f6a37dc57e4463fc9'), 'Lobby and staircase'],
+        [bk('613507919', '82b8450c2f1d2c488940e2095c9d2c83882e601a7843213abab0c1dc327b8244'), 'Bar']
+      ],
+      city: [
+        [wiki('0/04/Alexander_Nevsky_Cathedral%2C_Sofia_%28by_Pudelek%29.JPG'), 'Alexander Nevsky Cathedral']
+      ]
+    }
+  },
+  {
+    id: 'budapest', city: 'Budapest', country: 'Hungary', hotel: 'Mystery Hotel Budapest', score: '9.2',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 236, bag: false, stay: 573,
+    out: { from: 'ATH', to: 'BUD', dep: '20:00', arr: '21:05', mins: 125, by: 'Ryanair' },
+    back: { from: 'BUD', to: 'ATH', dep: '06:35', arr: '09:35', mins: 120, by: 'Ryanair' },
+    pool: false, sauna: 'free', spa: 'szechenyi', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Unlimited access to the hotel spa: sauna, steam room and jacuzzi', 'A palace building with an indoor garden', 'Near the metro, 1.6 km from the centre'],
+    mind: ['The flight back leaves at 06:35', 'Ryanair charges extra for a cabin bag, only a small bag is included', 'The spa is small and there is no swimming pool', 'Some guests find the breakfast choice limited'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 10 March. You pay at the hotel. The price needs a free Booking account.',
+    hotelUrl: 'https://www.booking.com/hotel/hu/mystery-budapest.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAzLTEyIiAKA0FUSBIKMjAyNy0wMy0xMhoDQlVEKgJGUjIENzU5NmoHCAESA0FUSHIHCAESA0JVRBpAEgoyMDI3LTAzLTE1IiAKA0JVRBIKMjAyNy0wMy0xNRoDQVRIKgJGUjIENzU5NWoHCAESA0JVRHIHCAESA0FUSEABQAFIAXABggELCP___________wGYAQE&curr=EUR&hl=en',
+    photos: {
+      spa: [
+        [bk('192120844', '2819aba0f30947c055051fde1d0e2021f92360b9f6436921be899890585dc431'), 'Jacuzzi under the glass roof'],
+        [bk('363427385', 'f6769bcfcff2852a7b1da37e1c433ceeef1120102093d8037c27b1af6e91e021'), 'Indoor garden']
+      ],
+      room: [
+        [bk('192120886', '55e9544b1f6f15ddc21bb816b8975f7b439ed14d367dac8ccfe3683258416751'), 'Room with the Mona Lisa'],
+        [bk('550689354', '4abfb9e44bf0e0c70c3759f02716dc33d64efc3d7c692f8e3453b569aa8007d0'), 'Room with a king bed'],
+        [bk('550688800', 'ee41b3eb5ee50c96375d7b4d7ba0615f504cab344e6c64ff40511570fadf2f70'), 'Bathroom']
+      ],
+      food: [
+        [bk('770192883', '64714485c51470216e7931711bf986f6957d0909a81401275c025845fae5d307'), 'Breakfast buffet'],
+        [bk('766433095', '81b0ccb5b46c93f71612a932833c8a3fab11c7d367289a96239e711682a25cfe'), 'Breakfast plates']
+      ],
+      hotel: [
+        [bk('233947624', '09f37e2dfc7aae8ed0ca88c22e3bcfa300865fab950744e97e7ab4de26ec332c'), 'Restaurant hall'],
+        [bk('233947550', 'd727f298e7eca6c9e1f94f571984b6ba50013ea29519e4c9ef6468526a2a84e7'), 'Courtyard']
+      ],
+      city: [
+        [wiki('5/5c/Danube_and_Hungarian_Parliament_Building_by_night.jpg'), 'The Danube and the Parliament at night']
+      ]
+    }
+  },
+  {
+    id: 'tirana-xheko-12', city: 'Tirana', country: 'Albania', hotel: 'Xheko Imperial Luxury Hotel & SPA', score: '9.1',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 240, bag: true, stay: 603,
+    out: { from: 'ATH', to: 'TIA', dep: '18:00', arr: '18:45', mins: 105, by: 'SKY express' },
+    back: { from: 'TIA', to: 'ATH', dep: '09:10', arr: '11:45', mins: 95, by: 'SKY express' },
+    pool: true, sauna: 'free', spa: null, // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Indoor pool, sauna, steam room and hot tub, unlimited spa access included in the rate', '10 minutes on foot from the main square', 'Guests love the spa and the breakfast', 'Bathrobes and slippers in the room'],
+    mind: ['Booking showed only one room left at this price, the next one is €689', 'The flight back on Monday leaves at 09:10', 'Booking also shows a cheaper partner offer, but it does not mention spa access'],
+    cancel: 'Pick the "Flexible + Breakfast" rate that says "unlimited spa access". Free cancellation until 9 March. You pay at the hotel.',
+    hotelUrl: 'https://www.booking.com/hotel/al/xheko-imperial.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDVElBKgJHUTIDNjkwagcIARIDQVRIcgcIARIDVElBGj8SCjIwMjctMDMtMTUiHwoDVElBEgoyMDI3LTAzLTE1GgNBVEgqAkdRMgM2OTFqBwgBEgNUSUFyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      spa: [
+        [bk('276107350', 'c03087f84b1653af7eb07bb9ee8342bb1a55f7b189d2619a398c4b3d764c471c'), 'Indoor pool'],
+        [bk('276037019', 'f33bb6507951e990e3e335c41dc819597f4cb65cb3bd26486e42fc981256f3bf'), 'Sauna'],
+        [bk('276037012', '9bff4699a60bf573aef3f60e743ce46e88adc9004afc3d6545b9017276e6440d'), 'Hammam']
+      ],
+      room: [
+        [bk('677795547', '24962b6074cc951825405dae06f9e9fab60e2bf7022ab9e0e7578e8c8c92e220'), 'Room'],
+        [bk('535519889', 'd560e0690dcd1d64865f4d2a31372f31cce8e127dfac7b3e4a55f17184ba8e2c'), 'Room with a garden window'],
+        [bk('677795127', '23fd002360bf9674bdde476d6378028bb58327d4a9a42bbf488b17bddd6fd0f5'), 'Bathroom']
+      ],
+      food: [
+        [bk('277795127', '3da2e332017ae805c9297c211ad77ab097ce463241d38d0b6a82e40afc014589'), 'Breakfast room'],
+        [bk('475364370', '47bf996763cc2bc341a59070228388b28618fc743cfbfb7042c9b5d8234f7785'), 'Restaurant']
+      ],
+      hotel: [
+        [bk('132028128', '8b66671c6e4e03aae8060162adec53983186f4a9ccf2e67ec80fdc599c9df5b4'), 'Lobby under the glass dome'],
+        [bk('132028125', '7add6feff558545db37dc46a411c32b2e16b0b1dedb7f90af0107fe45e2f48e2'), 'The dome']
+      ],
+      city: [
+        [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
+      ]
+    }
+  },
+  {
     id: 'tirana-xheko', city: 'Tirana', country: 'Albania', hotel: 'Xheko Imperial Luxury Hotel & SPA', score: '9.1',
     dates: '25 to 28 March', outDay: 'Thu 25 Mar', backDay: 'Sun 28 Mar',
     flights: 128, bag: false, stay: 717,
@@ -536,6 +500,113 @@ const TRIPS = [
       ],
       city: [
         [wiki('2/2c/Vista_dello_skyline_di_Tirana.jpg'), 'Tirana from above']
+      ]
+    }
+  },
+  {
+    id: 'warsaw', city: 'Warsaw', country: 'Poland', hotel: 'Radisson Collection Hotel', score: '8.9',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 276, bag: true, stay: 589,
+    out: { from: 'ATH', to: 'WAW', dep: '13:50', arr: '15:30', mins: 160, by: 'LOT' },
+    back: { from: 'WAW', to: 'ATH', dep: '15:20', arr: '19:05', mins: 165, by: 'LOT' },
+    pool: true, sauna: 'ask', spa: 'sante', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Indoor pool, jacuzzi and sauna zone', 'Bathrobes, slippers and heated bathroom floors', 'In the centre, 500 m from the metro'],
+    mind: ['You need Friday off', 'Guests say the pool is small, busy and a bit cold', 'Ask the hotel if the pool and sauna are included'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 11 March. You pay at the hotel. The price needs a free Booking account, it is €654 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/pl/radissonsascentrumwarszawa.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDV0FXKgJMTzIDNjAyagcIARIDQVRIcgcIARIDV0FXGj8SCjIwMjctMDMtMTUiHwoDV0FXEgoyMDI3LTAzLTE1GgNBVEgqAkxPMgM2MDNqBwgBEgNXQVdyBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      spa: [
+        [bk('370079184', 'c0c5a0b979113f1a2f943c68ff456100559a40e891d6d450419746e13286b7d3'), 'Pool and jacuzzi'],
+        [bk('370079178', 'f90884d27f92c30da2609c231d2b5f7bb9fbfab68a2538c390418c6f8563a3ab'), 'Pool'],
+        [bk('357389217', 'c2dedc16e169b8a88266d36fd5c83396b7e9387df19462455ab3f849ad2671bf'), 'Sauna and showers']
+      ],
+      room: [
+        [bk('357389025', 'f281b8c43403fe7a95adcd891f5212e80fa67cc2c9d35778c04a07c8c64f3df1'), 'Room with a king bed'],
+        [bk('448061609', 'c82cd0d47ff0eb1a72c40b113d6785760d2ce1ab5ee0c60a7a3c18b2a4465d99'), 'Bathrobe in the room'],
+        [bk('357389059', '88cfcf8f319ff8e4d703ca9a9ca555b26c2c817186b0881183393ce6795e1439'), 'Bedroom']
+      ],
+      food: [
+        [bk('371202602', '84cce98cfceeab55af9535527dc1cba1198c5c6ac17c9128ee82f609bedb3e61'), 'Egg on toast'],
+        [bk('448061608', 'da90e3cafb52620ce7b708ea7402224c748b6cb75e584b8b3358a7237aa2c193'), 'Pastries and fruit']
+      ],
+      hotel: [
+        [bk('448061593', '7fc7f6bcdf7a139afe7e34b6174b88144845e0b42336971d854fa0abd84f762e'), 'Lobby']
+      ],
+      city: [
+        [wiki('5/56/2018-07-08_Old_Town_Market_Square_in_Warsaw.jpg'), 'Old Town Market Square']
+      ]
+    }
+  },
+  {
+    id: 'bucharest', city: 'Bucharest', country: 'Romania', hotel: 'Grand Hotel Bucharest', score: '8.9',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 324, bag: true, stay: 542,
+    out: { from: 'ATH', to: 'OTP', dep: '19:20', arr: '20:55', mins: 95, by: 'TAROM' },
+    back: { from: 'OTP', to: 'ATH', dep: '16:40', arr: '18:20', mins: 100, by: 'TAROM' },
+    pool: true, sauna: 'free', spa: 'therme', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Pool on the 22nd floor, 2 saunas and a hot tub, free for guests', 'In the centre, 200 m from the metro', 'Large breakfast buffet and comfortable beds'],
+    mind: ['The breakfast room gets busy', 'Guests say the hotel shows its age in places', 'Booking has no photo of the pool'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 8 March. You pay at the hotel. The price needs a free Booking account, it is €601 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/ro/grand-hotel-bucharest.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDT1RQKgJSTzIDMjc0agcIARIDQVRIcgcIARIDT1RQGj8SCjIwMjctMDMtMTUiHwoDT1RQEgoyMDI3LTAzLTE1GgNBVEgqAlJPMgMyNzNqBwgBEgNPVFByBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      hotel: [
+        [bk('395530784', '9cdc8d5f5849808de0f77115c56f722453167cfaa17300c3694f3cc8169938e3'), 'The hotel at dusk'],
+        [bk('18117671', '61423efc5ffe379d9dac86cb66ac6db25ada55c160ca7fa7547dc848350d3238'), 'View from the top']
+      ],
+      spa: [
+        [bk('604750401', '445b4de6a4d99ccae994dc53ff948514b063370da56522a2738802b790563f85'), 'Sauna'],
+        [bk('605159750', '115f340bc4036ff8b9bb58bad8cb7a07dbcf320fee5c9ff56becea51620e2c3f'), 'Sun loungers']
+      ],
+      room: [
+        [bk('615850972', '4cfdf3223a4f8bce2217810673d20fae23f163a18ba4539c8a38fbefba2bb51f'), 'Room with a king bed'],
+        [bk('615850961', 'c82a5467c4a1df596cb682ea58a58337ecf3c2f109569c8d5dfc93e8c78822fb'), 'Room'],
+        [bk('604752875', 'df7f82cb41eedb83064ff961590737bcc1bb7af05801e6e552e38b40d674c94e'), 'Bathroom']
+      ],
+      food: [
+        [bk('132905875', '5659736ab1f4489ce88e9df0d12b4e2a4653e24574425920c11aaa43d1aa81b4'), 'Buffet'],
+        [bk('132904442', '0e9db4a41b66a1ee034e4949169f9c71d7872ccbfd7ea8c9941ec4e118a0c154'), 'Breakfast dishes'],
+        [bk('605158286', '085bb3d382ac03a43f653b9e7d9945471aa5265a9c64fa410c21706281fca6d7'), 'Restaurant with a view']
+      ],
+      city: [
+        [wiki('4/4c/Bucharest_-_Romanian_Athenaeum_%2819874090330%29.jpg'), 'Romanian Athenaeum']
+      ]
+    }
+  },
+  {
+    id: 'bucharest-continental', city: 'Bucharest', country: 'Romania', hotel: 'Grand Hotel Continental', score: '9.1',
+    dates: '12 to 15 March', outDay: 'Fri 12 Mar', backDay: 'Mon 15 Mar',
+    flights: 324, bag: true, stay: 553,
+    out: { from: 'ATH', to: 'OTP', dep: '19:20', arr: '20:55', mins: 95, by: 'TAROM' },
+    back: { from: 'OTP', to: 'ATH', dep: '16:40', arr: '18:20', mins: 100, by: 'TAROM' },
+    pool: false, sauna: 'free', spa: 'therme', // sauna: 'free', 'ask' (in the hotel, not sure it is included) or 'no'
+    good: ['Dry sauna and whirlpool, free for guests', 'Historic building in the centre', 'Guests praise the big breakfast buffet', 'Bathrobes and slippers in the room'],
+    mind: ['No swimming pool in the hotel', 'Old-style rooms, not modern'],
+    cancel: 'Pick the "Flexible + Breakfast" rate. Free cancellation until 4 March. You pay nothing until 3 March. The price needs a free Booking account, it is €613 without one.',
+    hotelUrl: 'https://www.booking.com/hotel/ro/grand-continental.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&selected_currency=EUR',
+    flightUrl: 'https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAzLTEyIh8KA0FUSBIKMjAyNy0wMy0xMhoDT1RQKgJSTzIDMjc0agcIARIDQVRIcgcIARIDT1RQGj8SCjIwMjctMDMtMTUiHwoDT1RQEgoyMDI3LTAzLTE1GgNBVEgqAlJPMgMyNzNqBwgBEgNPVFByBwgBEgNBVEhAAUABSAFwAYIBCwj___________8BmAEB&curr=EUR&hl=en',
+    photos: {
+      hotel: [
+        [bk('135994622', '5c402f8232dabca37f2be86658b2128853b60602be87bed10a6ebd6a2bda4df4'), 'The hotel on Victory Avenue'],
+        [bk('187449146', '3b0e9fcf2b5efddc08b2eff72a68f10256c94d52d1895a1e1c9e0bd21f63512a'), 'Lobby'],
+        [bk('193450976', '69f72426ff70c0a1ac7c82c1246fbfc8433d3185cd4977cccd4d9213ebc23dbf'), 'Dining room']
+      ],
+      spa: [
+        [bk('575330564', '75a8527f5125af5c7a4ffc293b1e1a3f5fa62a03d7d5667267e6f798960eebf6'), 'Whirlpool']
+      ],
+      room: [
+        [bk('187453246', 'c103c52dd6ae513b73a6e3c2480137c6c67a91c60b77a8b008f71d1ab4a3db19'), 'Room'],
+        [bk('187453350', '8a761fa117e55e61e63492353baa0f4f7a3a15d9e6a05c11948ed21cef391035'), 'Room with a king bed'],
+        [bk('187465401', '4a3058dd28638548eb281de96d0d72aa1f019086accc25ac6c91409c2511a86f'), 'Bathroom']
+      ],
+      food: [
+        [bk('655028142', 'e9199de629aceaaef86ca1f6113e69eb6cce6c52c3c04075e367c6b3b9488faa'), 'Breakfast buffet'],
+        [bk('655028734', '96052f64132f57b5fbea67ea30589e907061a42fc8c783e3e4552122788ee623'), 'Buffet, other side'],
+        [bk('135995112', '46435dc6a5689daa8c2e75820a181653ee2ba1d4b962e956eb53deaad6900bc6'), 'Cold cuts at breakfast']
+      ],
+      city: [
+        [wiki('4/4c/Bucharest_-_Romanian_Athenaeum_%2819874090330%29.jpg'), 'Romanian Athenaeum']
       ]
     }
   }
